@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnimalCare Veterinaria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family:'Roboto', sans-serif; background:#f9f9f9; color:#333;}
+
+    header {
+      background: linear-gradient(to right, #4CAF50, #81C784);
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+    }
+    header h1 {font-size:3em; margin-bottom:10px;}
+    header p {font-size:1.2em;}
+
+    nav {
+      background:#333;
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+    nav a {
+      color:white;
+      padding:15px 25px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+    nav a:hover {background:#4CAF50;}
+
+    section {padding:60px 20px; max-width:1200px; margin:auto;}
+    section h2 {text-align:center; margin-bottom:40px; color:#4CAF50; font-size:2.2em;}
+
+    .services {display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+    .card {
+      background:white;
+      padding:20px;
+      border-radius:12px;
+      flex:1 1 300px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.1);
+      text-align:center;
+      transition: transform 0.3s;
+    }
+    .card:hover {transform: translateY(-10px);}
+    .card img {width:100%; border-radius:12px; margin-bottom:15px;}
+    .card h3 {margin-bottom:10px; color:#333;}
+    .card p {color:#666; margin-bottom:15px;}
+    .card button {
+      background:#4CAF50; color:white; border:none; padding:10px 15px;
+      border-radius:6px; cursor:pointer; transition:0.3s;
+    }
+    .card button:hover {background:#388E3C;}
+
+    #about p {max-width:800px; margin:auto; text-align:center; line-height:1.6; font-size:1.1em;}
+
+    .contact {display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+    .contact .card {flex:1 1 400px;}
+    input, textarea {
+      width:100%; padding:12px; margin:10px 0; border-radius:6px; border:1px solid #ccc;
+    }
+    button.submit-btn {
+      background:#4CAF50; color:white; border:none; padding:12px 20px;
+      border-radius:6px; cursor:pointer; font-size:1em;
+      transition:0.3s;
+    }
+    button.submit-btn:hover {background:#388E3C;}
+
+    footer {background:#333; color:white; text-align:center; padding:25px 10px; margin-top:40px;}
+
+    @media(max-width:768px){
+      .services, .contact {flex-direction:column; align-items:center;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AnimalCare</h1>
+    <p>Donde tus mascotas son nuestra prioridad</p>
+  </header>
+
+  <nav>
+    <a href="#services">Servicios</a>
+    <a href="#about">Nosotros</a>
+    <a href="#contact">Contacto</a>
+  </nav>
+
+  <section id="services">
+    <h2>Servicios</h2>
+    <div class="services">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=600&q=80" alt="Consulta médica">
+        <h3>Consultas Médicas</h3>
+        <p>Revisiones completas para mantener a tu mascota saludable y feliz.</p>
+        <button>Agendar cita</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=600&q=80" alt="Vacunación">
+        <h3>Vacunación</h3>
+        <p>Protección integral con calendario completo de vacunas para todas las edades.</p>
+        <button>Agendar cita</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1561948955-570d0b5bcd1f?auto=format&fit=crop&w=600&q=80" alt="Urgencias">
+        <h3>Urgencias y Cirugías</h3>
+        <p>Atención inmediata y procedimientos quirúrgicos con el máximo cuidado.</p>
+        <button>Contactar</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=600&q=80" alt="Grooming">
+        <h3>Baños y Grooming</h3>
+        <p>Servicios de higiene y cuidado estético para consentir a tus mascotas.</p>
+        <button>Agendar cita</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>Nosotros</h2>
+    <p>AnimalCare es un equipo de profesionales apasionados por el bienestar animal. Nos dedicamos a brindar atención médica de calidad, cariño y respeto a cada mascota, asegurando su felicidad y salud integral.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contacto</h2>
+    <div class="contact">
+      <div class="card">
+        <form>
+          <input type="text" placeholder="Nombre" required>
+          <input type="email" placeholder="Correo" required>
+          <textarea rows="4" placeholder="Mensaje"></textarea>
+          <button type="submit" class="submit-btn">Enviar</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Ubicación</h3>
+        <p>Calle Ficticia 123, Ciudad Ejemplo, México</p>
+        <h3>Teléfono</h3>
+        <p>+52 55 1234 5678</p>
+        <h3>Email</h3>
+        <p>contacto@animalcare.com</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 AnimalCare Veterinaria. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
